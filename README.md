@@ -1,4 +1,4 @@
-# ftm-510
+# FTM-510
 Yaesu FTM-510 support tools
 
 
