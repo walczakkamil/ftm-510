@@ -2,7 +2,7 @@
 Yaesu FTM-510 support tools
 
 
-## generate_ftm510_csv.py
+## repeaters/generate_ftm510_csv.py
 Base on https://przemienniki.eu/eksport-danych/ will generate list that can be imported to Yaesu FTM-510
 
 Criteria:
